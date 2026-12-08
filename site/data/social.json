@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-10-07",
+  "publishedAt": "2026-12-07",
   "reviews": [
     {
       "companyId": 1,
@@ -36496,6 +36496,281 @@
         "boating"
       ],
       "audienceReason": "Local boating or sailing community. Relevant to lake-area visibility and introductions; account follows do not guarantee exposure to members."
+    },
+    {
+      "companyId": 1455,
+      "checkedOn": "2026-12-07",
+      "status": "checked",
+      "notes": "Public business account links reviewed for the BNI referral follow queue. Follow progress is recorded separately; no follows were performed.",
+      "sources": [
+        "https://jelledesign.net/"
+      ],
+      "accounts": [
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/jelledesign",
+          "evidence": "website_linked",
+          "scope": "business",
+          "source": "https://jelledesign.net/",
+          "notes": "Business/professional account linked by the company website. Activity and current account control have not been independently verified."
+        },
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/jelledesign",
+          "evidence": "website_linked",
+          "scope": "business",
+          "source": "https://jelledesign.net/",
+          "notes": "Business/professional account linked by the company website. Activity and current account control have not been independently verified."
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/user/jelledesign",
+          "evidence": "website_linked",
+          "scope": "business",
+          "source": "https://jelledesign.net/",
+          "notes": "Business/professional account linked by the company website. Activity and current account control have not been independently verified."
+        }
+      ]
+    },
+    {
+      "companyId": 1456,
+      "checkedOn": "2026-12-07",
+      "status": "checked",
+      "notes": "Public business account links reviewed for the BNI referral follow queue. Follow progress is recorded separately; no follows were performed.",
+      "sources": [
+        "https://www.jennifervickco.com/"
+      ],
+      "accounts": [
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/jennifervickco",
+          "evidence": "website_linked",
+          "scope": "business",
+          "source": "https://www.jennifervickco.com/",
+          "notes": "Business/professional account linked by the company website. Activity and current account control have not been independently verified."
+        },
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/jennifervickco",
+          "evidence": "website_linked",
+          "scope": "business",
+          "source": "https://www.jennifervickco.com/",
+          "notes": "Business/professional account linked by the company website. Activity and current account control have not been independently verified."
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/channel/UC44gVtG3HjIuCnzTh8Wt4Cw",
+          "evidence": "website_linked",
+          "scope": "business",
+          "source": "https://www.jennifervickco.com/",
+          "notes": "Business/professional account linked by the company website. Activity and current account control have not been independently verified."
+        }
+      ]
+    },
+    {
+      "companyId": 1457,
+      "checkedOn": "2026-12-07",
+      "status": "checked",
+      "notes": "Public business account links reviewed for the BNI referral follow queue. Follow progress is recorded separately; no follows were performed.",
+      "sources": [
+        "https://www.bluefoxroofing.com/"
+      ],
+      "accounts": [
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/bluefoxroofing",
+          "evidence": "website_linked",
+          "scope": "business",
+          "source": "https://www.bluefoxroofing.com/",
+          "notes": "Business/professional account linked by the company website. Activity and current account control have not been independently verified."
+        },
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/bluefoxroofing",
+          "evidence": "website_linked",
+          "scope": "business",
+          "source": "https://www.bluefoxroofing.com/",
+          "notes": "Business/professional account linked by the company website. Activity and current account control have not been independently verified."
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/@bluefoxroofing",
+          "evidence": "website_linked",
+          "scope": "business",
+          "source": "https://www.bluefoxroofing.com/",
+          "notes": "Business/professional account linked by the company website. Activity and current account control have not been independently verified."
+        }
+      ]
+    },
+    {
+      "companyId": 1458,
+      "checkedOn": "2026-12-07",
+      "status": "checked",
+      "notes": "Public business account links reviewed for the BNI referral follow queue. Follow progress is recorded separately; no follows were performed.",
+      "sources": [
+        "https://coleycleanco.com/"
+      ],
+      "accounts": [
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/profile.php?id=61593887756492",
+          "evidence": "website_linked",
+          "scope": "business",
+          "source": "https://coleycleanco.com/",
+          "notes": "Business/professional account linked by the company website. Activity and current account control have not been independently verified."
+        },
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/coleycleanco",
+          "evidence": "website_linked",
+          "scope": "business",
+          "source": "https://coleycleanco.com/",
+          "notes": "Business/professional account linked by the company website. Activity and current account control have not been independently verified."
+        },
+        {
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@coley.clean.co",
+          "evidence": "website_linked",
+          "scope": "business",
+          "source": "https://coleycleanco.com/",
+          "notes": "Business/professional account linked by the company website. Activity and current account control have not been independently verified."
+        }
+      ]
+    },
+    {
+      "companyId": 1459,
+      "checkedOn": "2026-12-07",
+      "status": "checked",
+      "notes": "Public business account links reviewed for the BNI referral follow queue. Follow progress is recorded separately; no follows were performed.",
+      "sources": [
+        "https://guaranteedplumbingnc.com/"
+      ],
+      "accounts": [
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/100144436072391",
+          "evidence": "website_linked",
+          "scope": "business",
+          "source": "https://guaranteedplumbingnc.com/",
+          "notes": "Business/professional account linked by the company website. Activity and current account control have not been independently verified."
+        },
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/guaranteedplumbingclt",
+          "evidence": "website_linked",
+          "scope": "business",
+          "source": "https://guaranteedplumbingnc.com/",
+          "notes": "Business/professional account linked by the company website. Activity and current account control have not been independently verified."
+        }
+      ]
+    },
+    {
+      "companyId": 1460,
+      "checkedOn": "2026-12-07",
+      "status": "checked",
+      "notes": "Public business account links reviewed for the BNI referral follow queue. Follow progress is recorded separately; no follows were performed.",
+      "sources": [
+        "https://www.organizemehelp.com/"
+      ],
+      "accounts": [
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/organizeme.help",
+          "evidence": "website_linked",
+          "scope": "business",
+          "source": "https://www.organizemehelp.com/",
+          "notes": "Business/professional account linked by the company website. Activity and current account control have not been independently verified."
+        },
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/organizeme.help",
+          "evidence": "website_linked",
+          "scope": "business",
+          "source": "https://www.organizemehelp.com/",
+          "notes": "Business/professional account linked by the company website. Activity and current account control have not been independently verified."
+        }
+      ]
+    },
+    {
+      "companyId": 1461,
+      "checkedOn": "2026-12-07",
+      "status": "checked",
+      "notes": "Public business account links reviewed for the BNI referral follow queue. Follow progress is recorded separately; no follows were performed.",
+      "sources": [
+        "https://squarecowmovers.com/locations/south-charlotte/"
+      ],
+      "accounts": [
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/squarecowmovers",
+          "evidence": "website_linked",
+          "scope": "brand",
+          "source": "https://squarecowmovers.com/locations/south-charlotte/",
+          "notes": "Shared Square Cow brand account linked by the South Charlotte location page; a separate local account is not established."
+        },
+        {
+          "platform": "instagram",
+          "url": "https://www.instagram.com/squarecowmoovers",
+          "evidence": "website_linked",
+          "scope": "brand",
+          "source": "https://squarecowmovers.com/locations/south-charlotte/",
+          "notes": "Shared Square Cow brand account linked by the South Charlotte location page; a separate local account is not established."
+        },
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/company/square-cow-moovers",
+          "evidence": "website_linked",
+          "scope": "brand",
+          "source": "https://squarecowmovers.com/locations/south-charlotte/",
+          "notes": "Shared Square Cow brand account linked by the South Charlotte location page; a separate local account is not established."
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/channel/UCqAjHkUVXfT3-xPKoFrFQFw",
+          "evidence": "website_linked",
+          "scope": "brand",
+          "source": "https://squarecowmovers.com/locations/south-charlotte/",
+          "notes": "Shared Square Cow brand account linked by the South Charlotte location page; a separate local account is not established."
+        }
+      ]
+    },
+    {
+      "companyId": 1462,
+      "checkedOn": "2026-12-07",
+      "status": "checked",
+      "notes": "Public business account links reviewed for the BNI referral follow queue. Follow progress is recorded separately; no follows were performed.",
+      "sources": [
+        "https://www.atlanticcoastmortgage.com/lo/nancy-rosenfeld/"
+      ],
+      "accounts": [
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/nancyrosenfeldacm",
+          "evidence": "website_linked",
+          "scope": "business",
+          "source": "https://www.atlanticcoastmortgage.com/lo/nancy-rosenfeld/",
+          "notes": "Business/professional account linked by the company website. Activity and current account control have not been independently verified."
+        }
+      ]
+    },
+    {
+      "companyId": 1463,
+      "checkedOn": "2026-12-07",
+      "status": "checked",
+      "notes": "Public business account links reviewed for the BNI referral follow queue. Follow progress is recorded separately; no follows were performed.",
+      "sources": [
+        "https://www.linkedin.com/company/lodestone-real-estate"
+      ],
+      "accounts": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/company/lodestone-real-estate",
+          "evidence": "possible",
+          "scope": "business",
+          "source": "https://www.linkedin.com/company/lodestone-real-estate",
+          "notes": "Public LinkedIn company profile identifies Lodestone Real Estate, its business website and Alison Alston. Not linked from the reviewed business homepage; confirm the match before following."
+        }
+      ]
     }
   ]
 }
